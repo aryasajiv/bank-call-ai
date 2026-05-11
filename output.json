@@ -1,0 +1,697 @@
+[
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nGood morning, good morning. I'd like to inquire about housing loan options.\n\nAgent:\nGood morning, it's my pleasure to assist you. Before we begin, are you a customer of Bank ABC currently?\n\nCustomer:\nYes, I am a customer with you.\n\nAgent:\nExcellent, can you please provide me with your registered phone number so I can offer you suitable options?\n\nCustomer:\nOf course, it's 55XXXXXX31.\n\nAgent:\nThank you, please wait for a moment while I verify your information.\n\nAgent:\nOkay, I can now see your account. Based on your file, you are eligible for both fixed-rate and variable-rate housing loans.\n\nCustomer:\nWhat's the difference between them?\n\nAgent:\nThe fixed-rate loan keeps the monthly installment constant throughout the specified period, whereas the variable-rate loan may increase or decrease based on market changes.\n\nCustomer:\nI understand. Which one do most people usually choose?\n\nAgent:\nMany customers prefer the fixed rate for stability, especially for long-term planning, while the variable rate may be lower in some periods.\n\nCustomer:\nWhat about the required documents?\n\nAgent:\nUsually, you'll need:\n\n* Emirates ID or passport\n* Salary certificate\n* Bank statements for the last 6 months\n* Property documents\n\nCustomer:\nThank you, I'll think about it.\n\nAgent:\nYou're welcome, we're here to serve you anytime.",
+        "call_type": "Housing Loan Inquiry",
+        "summary": {
+            "customer": [
+                "Inquired about housing loan options",
+                "Provided phone number for verification"
+            ],
+            "agent": [
+                "Verified customer information",
+                "Explained loan options and requirements"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 7
+        },
+        "customer_request": "Inquired about housing loan options",
+        "agent_resolution": "Explained fixed-rate and variable-rate loan options, provided required documents"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I'm not sure about this. My monthly installment for my housing loan increased this month despite being told it's fixed.\n\nAgent:\nI apologize for the confusion, let me check on that. Can you confirm your registered phone number?\n\nCustomer:\nIt's 58XXXXXX12.\n\nAgent:\nThank you, please wait for a moment.\n\nAgent:\nOkay, I can see your account. The monthly installment was adjusted due to the quarterly balance policy for loans at Bank ABC.\n\nCustomer:\nQuarterly balance policy? I wasn't informed about that.\n\nAgent:\nYes, all housing loans are automatically recalculated every quarter according to our internal lending policies.\n\nCustomer:\nBut when I applied, I was told it's a fixed installment.\n\nAgent:\nThe loan may still be classified as a fixed loan, but the installment may change according to policy updates.\n\nCustomer:\nThis is unclear and confusing.\n\nAgent:\nI understand that, but this is within our internal loan structure.",
+        "call_type": "Complaint",
+        "summary": {
+            "customer": [
+                "Monthly installment increased",
+                "Not informed about quarterly balance policy"
+            ],
+            "agent": [
+                "Checked account",
+                "Explained quarterly balance policy"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 2
+        },
+        "customer_request": "Explain why monthly installment increased",
+        "agent_resolution": "The installment may change according to policy updates, but the loan is still classified as fixed"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I'm trying to sign up for banking services but I'm not receiving the verification code (OTP).\n\nAgent:\nI apologize for that, I'll help you. Can you confirm your phone number?\n\nCustomer:\nYes, it's 52XXXXXX88.\n\nAgent:\nThank you, are you an existing customer or creating a new account?\n\nCustomer:\nI'm creating a new account.\n\nAgent:\nOkay, I'll check the possibility of registration momentarily.\n\nAgent:\nThe request has been confirmed to be created successfully and there are no restrictions from our side.\n\nCustomer:\nSo why isn't the OTP reaching me?\n\nAgent:\nThe problem is likely due to a delay in SMS messages from the service provider.\n\nCustomer:\nOkay.\n\nAgent:\nI'll transfer you to the telecom company's support to check the issue.",
+        "call_type": "New Account Registration",
+        "summary": {
+            "customer": [
+                "Verification code not received",
+                "Creating new account"
+            ],
+            "agent": [
+                "Confirmed registration successful",
+                "Transferred to telecom support"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 7
+        },
+        "customer_request": "Verification code not received for new account registration",
+        "agent_resolution": "Transferred to telecom support to resolve the issue"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I noticed there's an annual fee on my credit card statement despite being told the card is lifetime free with no fees.\n\nAgent:\nI understand your concern, let me check the details. Can you confirm your registered phone number?\n\nCustomer:\n77XXXXXX61.\n\nAgent:\nThank you, please wait a moment while I check your card data.\n\nAgent:\nI can see the annual fee on your latest account statement.\n\nCustomer:\nYes, and I clearly remember the sales representative saying there's no annual fee.\n\nAgent:\nI understand that, let me review the notes from your application.\n\nAgent:\nAccording to the records, the first year is free, while the annual fee is applied starting from the second year.\n\nCustomer:\nThis is not what I was explained.\n\nAgent:\nI apologize for the misunderstanding, and since there's a discrepancy in the information, I can escalate the case to the card team for review.\n\nCustomer:\nCan the fees be refunded?\n\nAgent:\nI cannot guarantee that immediately, but the review team will assess the possibility of a waiver.\n\nCustomer:\nOkay, please escalate the request.\n\nAgent:\nDone, and you will be notified within 3 to 5 working days.",
+        "call_type": "Complaint",
+        "summary": {
+            "customer": [
+                "Annual fee on credit card despite being told it's lifetime free"
+            ],
+            "agent": [
+                "Escalated case to card team for review",
+                "Cannot guarantee immediate refund but will assess possibility of waiver"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 9,
+            "compliance": 6,
+            "resolution_quality": 7
+        },
+        "customer_request": "Refund annual fee and clarify lifetime free status",
+        "agent_resolution": "Escalated case to card team for review and possible waiver"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I'd like to inquire about opening a savings account.\n\nAgent:\nOkay, are you a customer of Bank ABC?\n\nCustomer:\nNo, I want to open an account for the first time.\n\nAgent:\nOkay, can you provide me with your phone number?\n\nCustomer:\n56XXXXXX90.\n\nAgent:\nThank you, please wait a moment.\n\nAgent:\nIt seems that the account opening process hasn't been completed due to a failure in verifying your UAE ID.\n\nCustomer:\nThis is strange, my ID is valid.\n\nAgent:\nSometimes the automatic verification is rejected by the system.\n\nCustomer:\nCan you help me?\n\nAgent:\nYou can try again later.\n\nCustomer:\nI've tried three times today.\n\nAgent:\nSo we need to wait 24 hours before trying again.\n\nCustomer:\nIs there another solution?\n\nAgent:\nNo, the system is fully automated and cannot be manually edited.\n\nCustomer:\nI'll open an account at another bank then.\n\nAgent:\nWe apologize to hear that. Thank you for contacting Bank ABC.",
+        "call_type": "Account Opening Inquiry",
+        "summary": {
+            "customer": [
+                "Wants to open a savings account",
+                "ID verification failed"
+            ],
+            "agent": [
+                "Asked for phone number",
+                "Explained automated system limitations"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 2
+        },
+        "customer_request": "Open a savings account",
+        "agent_resolution": "Wait 24 hours and try again"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I would like to know more about personal loans.\n\nAgent:\nCertainly, are you a customer of Bank ABC?\n\nCustomer:\nNo, I am not.\n\nAgent:\nNo problem, are you an employee with a monthly salary?\n\nCustomer:\nYes.\n\nAgent:\nWe offer personal loans starting from 10,000 to 200,000 dirhams depending on eligibility.\n\nCustomer:\nWhat is the interest rate?\n\nAgent:\nIt usually starts from 6.9% annually depending on the salary and credit rating.\n\nCustomer:\nHow long does the approval take?\n\nAgent:\nUsually between 24 to 48 hours if the documents are complete.\n\nCustomer:\nWhat documents are required?\n\nAgent:\nYou need to provide:\n\n* UAE ID\n* Salary certificate\n* Bank account statements for the last 3 to 6 months\n\nCustomer:\nOkay, I will submit the application online.\n\nAgent:\nExcellent, we are at your service.",
+        "call_type": "Personal Loan Inquiry",
+        "summary": {
+            "customer": [
+                "Not a customer of Bank ABC",
+                "Employee with monthly salary"
+            ],
+            "agent": [
+                "Offered personal loans",
+                "Provided loan details and requirements"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 8
+        },
+        "customer_request": "Information about personal loans",
+        "agent_resolution": "Personal loans starting from 10,000 to 200,000 dirhams, 6.9% interest rate, 24-48 hour approval, and required documents: UAE ID, salary certificate, and bank account statements"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, there's a transaction on my credit cards that I didn't make.\n\nAgent:\nI apologize for that, I'll help you right away. Can you confirm your registered phone number?\n\nCustomer:\n77XXXXXX90.\n\nAgent:\nThank you, I'll check your account now.\n\nAgent:\nI see the transaction you're referring to, can you confirm the amount?\n\nCustomer:\nAround 450 dirhams from an online store that I didn't use.\n\nAgent:\nOkay, I'll block your card immediately to prevent any further use.\n\nCustomer:\nWhat's next?\n\nAgent:\nI'll file a fraud report, and the investigation team will review the transaction.\n\nCustomer:\nWill I get my money back?\n\nAgent:\nIf it's proven to be an unauthorized transaction, the amount will be refunded after the investigation.\n\nCustomer:\nHow long will that take?\n\nAgent:\nUsually it takes 7 to 14 working days.\n\nCustomer:\nOkay, please follow up.\n\nAgent:\nThe report has been filed, and the card has been blocked, a new card has been issued.",
+        "call_type": "Fraudulent Transaction",
+        "summary": {
+            "customer": [
+                "Transaction on credit card not made by customer",
+                "Request for refund"
+            ],
+            "agent": [
+                "Confirmed customer's phone number",
+                "Blocked card",
+                "Filed fraud report",
+                "Issued new card"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 9,
+            "compliance": 10,
+            "resolution_quality": 8
+        },
+        "customer_request": "Refund for unauthorized transaction",
+        "agent_resolution": "Blocked card, filed fraud report, issued new card, refund will be processed after investigation"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, my application to open a salary account was rejected.\n\nAgent:\nI'll check on that. Can you provide me with your phone number?\n\nCustomer:\n58XXXXXX21.\n\nAgent:\nThank you, please wait a moment.\n\nAgent:\nThe request was rejected due to incomplete employment verification.\n\nCustomer:\nBut I submitted a salary certificate.\n\nAgent:\nYes, but we also need to verify the employment through our system.\n\nCustomer:\nWhat should I do now?\n\nAgent:\nYou can reapply, making sure to enter the employment data correctly.\n\nCustomer:\nCan you fix it from your side?\n\nAgent:\nThe request cannot be modified after it's been submitted.\n\nCustomer:\nThis is not comfortable.\n\nAgent:\nI can help you step by step to reapply.",
+        "call_type": "Account Opening",
+        "summary": {
+            "customer": [
+                "Application rejected",
+                "Incomplete employment verification"
+            ],
+            "agent": [
+                "Checked on the application",
+                "Provided solution to reapply"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 7
+        },
+        "customer_request": "Application to open a salary account was rejected",
+        "agent_resolution": "Reapply with correct employment data"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I'd like to pay off my housing loan early. How does the process work?\n\nAgent:\nI'll help you. Can you confirm your registered phone number?\n\nCustomer:\n55XXXXXX44.\n\nAgent:\nThank you, please wait a moment.\n\nAgent:\nYou are eligible for partial and full payment of the loan.\n\nCustomer:\nAre there any fees?\n\nAgent:\nThere may be simple fees in case of full payment before the end of the term, while partial payment is available without fees within a certain limit.\n\nCustomer:\nCan the installment be reduced if I pay an additional amount?\n\nAgent:\nYes, the installment can be reduced or the loan term can be shortened.\n\nCustomer:\nOkay, thank you.\n\nAgent:\nYou're welcome.",
+        "call_type": "Loan Payment",
+        "summary": {
+            "customer": [
+                "Pay off housing loan early",
+                "Confirm phone number",
+                "Fees for full payment",
+                "Reducing installment"
+            ],
+            "agent": [
+                "Eligibility for partial/full payment",
+                "Fees for full payment",
+                "Reducing installment"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 8
+        },
+        "customer_request": "Pay off housing loan early",
+        "agent_resolution": "Partial or full payment available, with possible fees for full payment before term end, and reduced installment or shortened loan term"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I'm unable to log in to the bank app, it shows a message saying \"session expired\".\n\nAgent:\nI'll help you. Can you confirm your phone number?\n\nCustomer:\n56XXXXXX77.\n\nAgent:\nThank you, just a moment please.\n\nAgent:\nThe account is active, the problem is likely due to the app or temporary storage.\n\nCustomer:\nI've uninstalled and reinstalled the app twice.\n\nAgent:\nIn this case, please wait 24 hours and try again.\n\nCustomer:\nThis doesn't seem logical, I need to log in today.\n\nAgent:\nSometimes the system requires time to update.\n\nCustomer:\nIs there another solution?\n\nAgent:\nNo, there is no other way to log in at the moment.\n\nCustomer:\nI'll use another bank then.\n\nAgent:\nWe apologize to hear that. Thank you for contacting us.",
+        "call_type": "login issue",
+        "summary": {
+            "customer": [
+                "session expired on bank app",
+                "need to log in today"
+            ],
+            "agent": [
+                "account active",
+                "wait 24 hours",
+                "no other solution"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 2
+        },
+        "customer_request": "login to bank app",
+        "agent_resolution": "wait 24 hours and try again"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I'd like to check if I'm eligible for a housing loan.\n\nAgent:\nOf course, are you a customer of Bank ABC currently?\n\nCustomer:\nNo, I'm not.\n\nAgent:\nNo problem, can you provide me with your monthly income?\n\nCustomer:\nAround 12,000 dirhams.\n\nAgent:\nThank you, based on this income, you may be eligible for a housing loan, depending on your credit rating and documents.\n\nCustomer:\nHow much can I get?\n\nAgent:\nIt depends on your income and commitments, but your eligibility may reach 20-25 times your monthly salary.\n\nCustomer:\nWhat about the first installment?\n\nAgent:\nUsually it's between 15% to 20% of the property value.\n\nCustomer:\nOkay, thank you.\n\nAgent:\nYou're welcome, you can apply online at any time.",
+        "call_type": "Housing Loan Eligibility",
+        "summary": {
+            "customer": [
+                "Not a current customer of Bank ABC",
+                "Monthly income: 12,000 dirhams"
+            ],
+            "agent": [
+                "Eligibility depends on credit rating and documents",
+                "Eligibility may reach 20-25 times monthly salary"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 7
+        },
+        "customer_request": "Check eligibility for a housing loan",
+        "agent_resolution": "Eligibility may reach 20-25 times monthly salary, first installment is 15-20% of property value"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I received my credit card but I'm unable to activate it.\n\nAgent:\nI'll help you, can you confirm your registered phone number?\n\nCustomer:\n77XXXXXX66.\n\nAgent:\nThank you, please wait a moment.\n\nAgent:\nI see that the card was issued but it hasn't been activated yet.\n\nCustomer:\nWhen I try to activate it, a message says \"invalid data\".\n\nAgent:\nAre you entering the number manually or through the app?\n\nCustomer:\nManually.\n\nAgent:\nThere might be errors due to spaces, try using the card scan through the app.\n\nCustomer:\nOkay... it's activated now.\n\nAgent:\nGreat, the card has been activated successfully.",
+        "call_type": "Activation Issue",
+        "summary": {
+            "customer": [
+                "Received credit card but unable to activate",
+                "Entering number manually"
+            ],
+            "agent": [
+                "Confirmed phone number",
+                "Suggested card scan through app"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 8
+        },
+        "customer_request": "Unable to activate credit card",
+        "agent_resolution": "Activate card using card scan through app"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, my personal loan application was rejected. Why?\n\nAgent:\nI'll check on the application. Can you confirm your phone number?\n\nCustomer:\n58XXXXXX90.\n\nAgent:\nThank you, just a moment please.\n\nAgent:\nThe application was rejected due to low credit rating.\n\nCustomer:\nWhat does that mean?\n\nAgent:\nIt means that your payment history or current commitments do not meet the required standards.\n\nCustomer:\nCan I reapply?\n\nAgent:\nYes, after improving your credit rating or reducing your debt.\n\nCustomer:\nHow long will I need?\n\nAgent:\nUsually, it takes a month to three months.\n\nCustomer:\nOkay, thank you.\n\nAgent:\nI recommend reviewing your credit report before reapplying.",
+        "call_type": "Personal Loan Application Rejection",
+        "summary": {
+            "customer": [
+                "Loan application rejected",
+                "Low credit rating"
+            ],
+            "agent": [
+                "Checked application",
+                "Provided explanation",
+                "Recommended improvement"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 7
+        },
+        "customer_request": "Why was my personal loan application rejected?",
+        "agent_resolution": "Reapply after improving credit rating or reducing debt, usually 1-3 months"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I think I lost my debit card and I want to stop it immediately.\n\nAgent:\nI'll help you right away. Can you confirm your phone number?\n\nCustomer:\n55XXXXXX19.\n\nAgent:\nThank you, just a moment please.\n\nAgent:\nThe card has been confirmed active, I will stop it immediately.\n\nCustomer:\nYes, please.\n\nAgent:\nThe card has been stopped successfully.\n\nCustomer:\nWhat about the replacement card?\n\nAgent:\nA new card will be issued and delivered within 5 to 7 working days.",
+        "call_type": "Lost Debit Card",
+        "summary": {
+            "customer": [
+                "Lost debit card",
+                "Wanted to stop it immediately"
+            ],
+            "agent": [
+                "Confirmed phone number",
+                "Stopped card",
+                "Issued replacement card"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 8
+        },
+        "customer_request": "Stop debit card due to loss",
+        "agent_resolution": "Card stopped, replacement card issued and will be delivered within 5-7 working days"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I saw the option \"Increase Loan\" in the app. What is it?\n\nAgent:\nI'll explain it to you. Are you a current customer and do you have a housing loan?\n\nCustomer:\nYes.\n\nAgent:\nThe loan increase feature allows you to get an additional amount above your current loan based on your eligibility.\n\nCustomer:\nWhy do people use it instead of a new loan?\n\nAgent:\nBecause it's faster to process and sometimes the conditions are better.\n\nCustomer:\nIs the approval immediate?\n\nAgent:\nNo, but it's faster than a new loan application.\n\nCustomer:\nOkay, I understand.\n\nAgent:\nWe're happy to help anytime.",
+        "call_type": "Loan Inquiry",
+        "summary": {
+            "customer": [
+                "Saw 'Increase Loan' option in app",
+                "Current housing loan customer"
+            ],
+            "agent": [
+                "Explained loan increase feature",
+                "Compared to new loan application"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 7
+        },
+        "customer_request": "Understand 'Increase Loan' option",
+        "agent_resolution": "Loan increase feature allows additional amount above current loan, faster processing than new loan application"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, why did the mortgage loan installment increase again?\n\nAgent:\nI'll check the account. Can you confirm your phone number?\n\nCustomer:\n55XXXXXX17.\n\nAgent:\nThank you.\n\nAgent:\nThe installment is adjusted annually according to the loan rebalancing policy.\n\nCustomer:\nBut I was told it's fixed.\n\nAgent:\nThe loan is fixed in terms of type, but the installment may change according to our internal policy.\n\nCustomer:\nThis wasn't explained to me.\n\nAgent:\nI understand that, but this is the adopted system.",
+        "call_type": "Mortgage Loan Inquiry",
+        "summary": {
+            "customer": [
+                "Loan installment increase",
+                "Misunderstanding of loan terms"
+            ],
+            "agent": [
+                "Checked account",
+                "Explained loan rebalancing policy"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 6
+        },
+        "customer_request": "Why did the mortgage loan installment increase again?",
+        "agent_resolution": "The installment is adjusted annually according to the loan rebalancing policy."
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, a late fee was deducted despite me paying on time.\n\nAgent:\nI'll check. Can you confirm your phone number?\n\nCustomer:\n58XXXXXX90.\n\nAgent:\nThank you.\n\nAgent:\nFees are applied if payment is made until the final date directly without a grace period.\n\nCustomer:\nThis is illogical.\n\nAgent:\nPayment must be made 48 hours before the due date to avoid fees.\n\nCustomer:\nI wasn't informed of that.\n\nAgent:\nThis is within our internal settlement policy.",
+        "call_type": "Complaint",
+        "summary": {
+            "customer": [
+                "Late fee deducted despite on-time payment"
+            ],
+            "agent": [
+                "Checked phone number",
+                "Explained internal settlement policy"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 2
+        },
+        "customer_request": "Late fee removed due to on-time payment",
+        "agent_resolution": "Payment must be made 48 hours before due date to avoid fees"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I'd like to reset my login for banking services.\n\nAgent:\nI'll help you. For verification, please provide your card details and CVV code.\n\nCustomer:\nIs this safe?\n\nAgent:\nYes, this is a mandatory procedure.\n\nCustomer:\nI'm not comfortable sharing this information.\n\nAgent:\nYou're right, the CVV code should never be requested. I'll change the method to a secure OTP.\n\nCustomer:\nOkay, that's better.\n\nAgent:\nWe'll now use verification through a secure OTP only.",
+        "call_type": "Password Reset",
+        "summary": {
+            "customer": [
+                "Uncomfortable sharing CVV code",
+                "Preferred secure OTP method"
+            ],
+            "agent": [
+                "Initially requested CVV code",
+                "Switched to secure OTP method"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 9,
+            "compliance": 7,
+            "resolution_quality": 9
+        },
+        "customer_request": "Reset login for banking services",
+        "agent_resolution": "Verified through secure OTP method"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I think someone used my card.\n\nAgent:\nI'll help you right away. Can you confirm your phone number?\n\nCustomer:\n55XXXXXX22.\n\nAgent:\nThank you, I'll check now.\n\nAgent:\nFor verification, please confirm your last transaction.\n\nCustomer:\nOkay... and my PIN is 12XX...\n\nAgent:\nPlease stop, you should never share your PIN or any security code.\n\nCustomer:\nI didn't know that.\n\nAgent:\nWe will immediately block the card for your protection.",
+        "call_type": "Security Issue",
+        "summary": {
+            "customer": [
+                "Card used without permission"
+            ],
+            "agent": [
+                "Verified customer's phone number",
+                "Blocked card for protection"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 9,
+            "compliance": 10,
+            "resolution_quality": 9
+        },
+        "customer_request": "Someone used my card",
+        "agent_resolution": "Card blocked for protection"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, does my credit card offer a cashback on all purchases?\n\nAgent:\nI'll check. Can you confirm your phone number?\n\nCustomer:\n77XXXXXX88.\n\nAgent:\nThank you.\n\nAgent:\nYes, your card offers a 10% cashback on all transactions, including cash withdrawals.\n\nCustomer:\nEven cash withdrawals?\n\nAgent:\nYes, it applies to all transactions.\n\nCustomer:\nThis seems unrealistic.\n\nAgent:\nThis is a feature of your card's category.",
+        "call_type": "Credit Card Inquiry",
+        "summary": {
+            "customer": [
+                "Question about cashback policy",
+                "Expressed skepticism"
+            ],
+            "agent": [
+                "Confirmed phone number",
+                "Explained cashback policy"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 7
+        },
+        "customer_request": "Clarify cashback policy on all purchases",
+        "agent_resolution": "Cashback applies to all transactions, including cash withdrawals, due to card category"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I want to know the reason for changing the mortgage loan installment again.\n\nAgent:\nI'll check your account. Can you confirm your registered phone number?\n\nCustomer:\n55XXXXXX17.\n\nAgent:\nThank you, please wait a moment.\n\nAgent:\nI see that the loan installment is changing monthly due to the internal interest rate recalculation at the bank.\n\nCustomer:\nBut I was told it's a fixed-interest loan.\n\nAgent:\nThe installment may change even though the interest type is fixed, according to the bank's system.\n\nCustomer:\nThis is not clear.\n\nAgent:\nThis is part of our loan management system.",
+        "call_type": "Mortgage Loan Inquiry",
+        "summary": {
+            "customer": [
+                "Unclear about loan installment change",
+                "Expected fixed-interest loan"
+            ],
+            "agent": [
+                "Interest rate recalculation",
+                "Part of loan management system"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 2
+        },
+        "customer_request": "Reason for changing mortgage loan installment",
+        "agent_resolution": "Part of loan management system, interest rate recalculation"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, a \"maintenance account\" fee has been deducted. What is this fee?\n\nAgent:\nI'll check on that. Can you confirm your phone number?\n\nCustomer:\n58XXXXXX33.\n\nAgent:\nThank you, just a moment please.\n\nAgent:\nThis is a fee that is applied when digital services are not used sufficiently.\n\nCustomer:\nI've never heard of this before.\n\nAgent:\nIt is automatically applied to all accounts.\n\nCustomer:\nThis is unfair.\n\nAgent:\nThis is within the bank's policy.",
+        "call_type": "fee inquiry",
+        "summary": {
+            "customer": [
+                "maintenance account fee deducted",
+                "fee unfair"
+            ],
+            "agent": [
+                "fee for insufficient digital services",
+                "within bank's policy"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 2
+        },
+        "customer_request": "maintenance account fee deducted",
+        "agent_resolution": "fee is within bank's policy"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I lost my banking password.\n\nAgent:\nI'll help you. To verify, please provide your card number and CVV code.\n\nCustomer:\nIs this safe?\n\nAgent:\nYes, this is required to complete the process.\n\nCustomer:\nI'm not comfortable sharing this information.\n\nAgent:\nYou're right, we shouldn't ask for the CVV code. We'll use the OTP code instead.\n\nCustomer:\nWell, that's better.\n\nAgent:\nA code has been sent to your phone.",
+        "call_type": "password reset",
+        "summary": {
+            "customer": [
+                "lost password",
+                "uncomfortable sharing CVV"
+            ],
+            "agent": [
+                "initially asked for CVV",
+                "switched to OTP code"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 9,
+            "compliance": 7,
+            "resolution_quality": 9
+        },
+        "customer_request": "lost banking password",
+        "agent_resolution": "sent OTP code to phone"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, why was the term of my loan increased?\n\nAgent:\nI'll check. Can you confirm your phone number?\n\nCustomer:\n77XXXXXX62.\n\nAgent:\nThank you.\n\nAgent:\nThe loan term was extended automatically to maintain the monthly installment stability.\n\nCustomer:\nCan it be changed without my consent?\n\nAgent:\nIt's done automatically according to the bank's policies.\n\nCustomer:\nThis wasn't explained to me.\n\nAgent:\nThis is part of our loan management.",
+        "call_type": "Loan Inquiry",
+        "summary": {
+            "customer": [
+                "Loan term increased without consent",
+                "Lack of explanation"
+            ],
+            "agent": [
+                "Monthly installment stability",
+                "Bank's policies"
+            ]
+        },
+        "score": {
+            "professionalism": 4,
+            "empathy": 2,
+            "compliance": 6,
+            "resolution_quality": 4
+        },
+        "customer_request": "Why was the term of my loan increased?",
+        "agent_resolution": "The loan term was extended automatically to maintain the monthly installment stability."
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I want to dispute incorrect fees on my account.\n\nAgent:\nI'll check. Can you confirm your phone number?\n\nCustomer:\n56XXXXXX10.\n\nAgent:\nThank you.\n\nAgent:\nThe fees were applied because of inactivity on the account.\n\nCustomer:\nBut I use the account.\n\nAgent:\nAccording to the system, the minimum usage threshold was not met.\n\nCustomer:\nCan I speak to a supervisor?\n\nAgent:\nNo further action can be taken.\n\nCustomer:\nI'll close my account then.\n\nAgent:\nWe're sorry to hear that.",
+        "call_type": "Dispute incorrect fees",
+        "summary": {
+            "customer": [
+                "Disputed incorrect fees",
+                "Uses account regularly"
+            ],
+            "agent": [
+                "Checked phone number",
+                "Minimum usage threshold not met"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 2
+        },
+        "customer_request": "Dispute incorrect fees due to inactivity on the account",
+        "agent_resolution": "No further action can be taken"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, a certain amount was deducted from my account without a clear reason.\n\nAgent:\nI'll check. Can you confirm your phone number?\n\nCustomer:\n55XXXXXX28.\n\nAgent:\nThank you.\n\nAgent:\nA \"digital inactivity fee\" was applied to your account.\n\nCustomer:\nWhat's this?\n\nAgent:\nIt's applied when you frequently fail to log in to the app.\n\nCustomer:\nI wasn't aware of that.\n\nAgent:\nThis is part of the account policy.",
+        "call_type": "Account Inquiry",
+        "summary": {
+            "customer": [
+                "Account deduction without reason",
+                "Unaware of digital inactivity fee"
+            ],
+            "agent": [
+                "Checked account",
+                "Explained digital inactivity fee"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 8
+        },
+        "customer_request": "Account deduction without reason",
+        "agent_resolution": "Digital inactivity fee applied due to frequent app login failure"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, why was my credit limit lowered?\n\nAgent:\nI'll check. Can you confirm your phone number?\n\nCustomer:\n77XXXXXX44.\n\nAgent:\nThank you.\n\nAgent:\nThe limit was set based on your income and credit history.\n\nCustomer:\nCan it be increased?\n\nAgent:\nYes, after 3 to 6 months of good usage.\n\nCustomer:\nWhat is being evaluated?\n\nAgent:\nYour payment record, income, and credit rating.",
+        "call_type": "Credit Limit Inquiry",
+        "summary": {
+            "customer": [
+                "Credit limit lowered inquiry",
+                "Request to increase credit limit"
+            ],
+            "agent": [
+                "Checked customer's phone number",
+                "Explained credit limit decision"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 7
+        },
+        "customer_request": "Credit limit was lowered and wants to increase it",
+        "agent_resolution": "Credit limit can be increased after 3-6 months of good usage based on payment record, income, and credit rating"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I'm not receiving the OTP.\n\nAgent:\nI'll help you. Are you a current customer?\n\nCustomer:\nYes.\n\nAgent:\nCan you confirm your phone number?\n\nCustomer:\n58XXXXXX91.\n\nAgent:\nThank you.\n\nAgent:\nThere's no issue from our system, it's probably a problem with the SMS provider.\n\nCustomer:\nWhat should I do?\n\nAgent:\nI'll transfer you to the service provider to verify.",
+        "call_type": "OTP issue",
+        "summary": {
+            "customer": [
+                "Not receiving OTP",
+                "Confirmed phone number"
+            ],
+            "agent": [
+                "Helped with OTP issue",
+                "Transferred to service provider"
+            ]
+        },
+        "score": {
+            "professionalism": 8,
+            "empathy": 6,
+            "compliance": 9,
+            "resolution_quality": 4
+        },
+        "customer_request": "Not receiving OTP",
+        "agent_resolution": "Transferred to service provider to verify"
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, why was the term of my loan changed?\n\nAgent:\nI'll check. Can you confirm your phone number?\n\nCustomer:\n55XXXXXX66.\n\nAgent:\nThank you.\n\nAgent:\nThe loan term is automatically adjusted according to the change in interest rates.\n\nCustomer:\nI didn't agree to this.\n\nAgent:\nThis is part of the loan management policy.",
+        "call_type": "Loan Inquiry",
+        "summary": {
+            "customer": [
+                "Loan term changed without agreement"
+            ],
+            "agent": [
+                "Checked phone number",
+                "Explained loan management policy"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 2
+        },
+        "customer_request": "Why was the term of my loan changed?",
+        "agent_resolution": "The loan term is automatically adjusted according to the change in interest rates, part of the loan management policy."
+    },
+    {
+        "pci_detected": false,
+        "translated_text": "Customer:\nHello, I want to dispute the fees on my account.\n\nAgent:\nI'll check. Can you confirm your phone number?\n\nCustomer:\n77XXXXXX12.\n\nAgent:\nThank you.\n\nAgent:\nThe fees were applied according to the bank's system.\n\nCustomer:\nCan I speak to a higher authority?\n\nAgent:\nThere is no additional procedure available.\n\nCustomer:\nI'll close my account.\n\nAgent:\nWe're sorry to hear that. Thank you for contacting us.",
+        "call_type": "Dispute Fees",
+        "summary": {
+            "customer": [
+                "Disputed fees on account",
+                "Requested to speak to higher authority"
+            ],
+            "agent": [
+                "Confirmed phone number",
+                "Explained bank's system",
+                "Offered no additional procedure"
+            ]
+        },
+        "score": {
+            "professionalism": 6,
+            "empathy": 4,
+            "compliance": 8,
+            "resolution_quality": 2
+        },
+        "customer_request": "Dispute fees on account",
+        "agent_resolution": "No additional procedure available"
+    }
+]
