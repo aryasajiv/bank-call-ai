@@ -1,0 +1,316 @@
+[
+  {
+    "conversation_id": 1,
+    "summary": "No messages found in conversation (pipeline issue)",
+    "error": "missing_messages"
+  },
+  {
+    "conversation_id": 2,
+    "topic": "Housing Loan Inquiry",
+    "summary": "Customer's home loan monthly payment increased due to the bank's quarterly balance policy, despite being told it was fixed. The customer was not informed about the policy update. The agent explained that the loan may still be classified as fixed but the payment can change based on policy updates.",
+    "key_points": [
+      "Customer's home loan monthly payment increased",
+      "Quarterly balance policy update not communicated to customer",
+      "Loan may still be classified as fixed but payment can change"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 3,
+    "topic": "Verification Code (OTP) Issue",
+    "summary": "Customer experiencing issues with receiving verification code for new account sign-up. Issue suspected to be with telecom service provider. Agent to transfer customer to telecom support.",
+    "key_points": [
+      "Customer opening new account",
+      "Verification code not received",
+      "Issue suspected with telecom service provider",
+      "Agent to transfer customer to telecom support"
+    ],
+    "outcome": "resolved / pending"
+  },
+  {
+    "conversation_id": 4,
+    "topic": "Credit Card Annual Fee Inquiry",
+    "summary": "Customer disputed an annual fee on their credit card, citing a previous sales representative's statement that the card had no annual fees. The agent verified the customer's details, reviewed the account statement, and escalated the case to the credit card team for review.",
+    "key_points": [
+      "Customer disputed an annual fee on their credit card",
+      "Annual fee is waived for the first year, applied from the second year",
+      "Case escalated to the credit card team for review"
+    ],
+    "outcome": "pending"
+  },
+  {
+    "conversation_id": 5,
+    "topic": "savings account inquiry",
+    "summary": "Customer inquired about opening a savings account with Bank ABC, but was unable to complete the process due to a UAE ID verification failure. The agent suggested waiting 24 hours before trying again, but no alternative solutions were available.",
+    "key_points": [
+      "Customer inquired about opening a savings account",
+      "UAE ID verification failed due to system rejection",
+      "Waiting 24 hours before trying again is the recommended solution"
+    ],
+    "outcome": "pending"
+  },
+  {
+    "conversation_id": 6,
+    "topic": "Personal Loan Inquiry",
+    "summary": "Customer inquired about personal loans with Bank ABC, provided employment details, and was informed about eligibility, interest rates, and required documents.",
+    "key_points": [
+      "Customer is not a Bank ABC customer",
+      "Personal loans offered from 10,000 to 200,000 dirhams",
+      "Interest rate starts from 6.9% per annum",
+      "Approval takes 24-48 hours with complete documents",
+      "Required documents: Emirates ID, salary certificate, and bank statements"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 7,
+    "topic": "Unauthorized credit card transaction",
+    "summary": "Customer reported an unauthorized transaction on their credit card. The agent assisted by blocking the card, filing a fraud report, and issuing a new card. Refund will be processed after investigation, expected within 7-14 working days.",
+    "key_points": [
+      "Unauthorized transaction reported on customer's credit card",
+      "Card blocked to prevent further use",
+      "Fraud report filed and investigation initiated",
+      "Refund expected within 7-14 working days if transaction is unauthorized"
+    ],
+    "outcome": "resolved"
+  },
+  {
+    "conversation_id": 8,
+    "topic": "salary account application rejection",
+    "summary": "Customer's salary account application was rejected due to incomplete employment verification. Agent guided the customer on how to reapply with correct employment details.",
+    "key_points": [
+      "Application rejected due to incomplete employment verification",
+      "Customer needs to reapply with correct employment details",
+      "Agent cannot modify the application after submission"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 9,
+    "topic": "early home loan repayment inquiry",
+    "summary": "Customer inquired about early home loan repayment, confirmed phone number, and discussed fees and payment options.",
+    "key_points": [
+      "Customer is eligible for partial and full payment of the loan",
+      "Partial payment is available without fees within a certain limit",
+      "Monthly payment can decrease or loan term can be shortened with additional payment"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 10,
+    "topic": "bank app login issue",
+    "summary": "Customer unable to log in to bank app due to 'session expired' message. Agent confirms account is active but suggests issue may be with app or temporary storage. Customer has tried reinstalling app but still unable to log in.",
+    "key_points": [
+      "Customer unable to log in to bank app",
+      "Account is active but issue persists",
+      "Customer has tried reinstalling app"
+    ],
+    "outcome": "pending"
+  },
+  {
+    "conversation_id": 11,
+    "topic": "Housing Loan Inquiry",
+    "summary": "Customer inquired about home loan eligibility, provided income, and discussed loan terms. Eligibility may reach up to 20-25 times monthly salary, with first installment between 15% to 20% of property value.",
+    "key_points": [
+      "Customer not currently a Bank ABC customer",
+      "Monthly income: 12,000 dirhams",
+      "Eligibility may reach up to 20-25 times monthly salary",
+      "First installment: 15% to 20% of property value"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 12,
+    "topic": "credit card activation issue",
+    "summary": "Customer received credit card but was unable to activate it due to 'invalid data' error. Agent assisted in resolving the issue by suggesting the use of the card scan feature through the app.",
+    "key_points": [
+      "Customer received credit card but was unable to activate it",
+      "Agent confirmed customer's registered phone number",
+      "Agent suggested using the card scan feature through the app to resolve the issue"
+    ],
+    "outcome": "resolved"
+  },
+  {
+    "conversation_id": 13,
+    "topic": "personal loan application rejection",
+    "summary": "Customer's personal loan application was rejected due to a low credit score. The agent advised the customer to improve their credit score or reduce debt before reapplying.",
+    "key_points": [
+      "Application rejected due to low credit score",
+      "Customer advised to improve credit score or reduce debt",
+      "Reapplication possible after 1-3 months"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 14,
+    "topic": "Lost Debit Card Cancellation",
+    "summary": "Customer reported lost debit card and requested immediate cancellation. Agent confirmed phone number, cancelled the card, and informed about replacement card issuance.",
+    "key_points": [
+      "Customer reported lost debit card",
+      "Card cancellation confirmed",
+      "Replacement card issuance within 5-7 working days"
+    ],
+    "outcome": "resolved"
+  },
+  {
+    "conversation_id": 15,
+    "topic": "Increase Loan feature inquiry",
+    "summary": "Customer inquired about the 'Increase Loan' feature in the app, and was explained its purpose and benefits. The customer understood the difference between this feature and a new loan application.",
+    "key_points": [
+      "Customer has an existing home loan",
+      "Loan increase feature allows additional funds above current loan",
+      "Faster processing and potentially more favorable terms compared to new loan"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 17,
+    "topic": "housing loan inquiry",
+    "summary": "Customer inquired about the increase in their home loan monthly payment, citing a previous understanding that it was fixed. Agent explained that the loan type is fixed but the payment may change annually due to the bank's internal policy.",
+    "key_points": [
+      "Customer's home loan monthly payment increased",
+      "Payment adjustment is due to the bank's loan rebalancing policy",
+      "Loan type is fixed, but payment may change annually"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 17,
+    "summary": "No messages found in conversation (pipeline issue)",
+    "error": "missing_messages"
+  },
+  {
+    "conversation_id": 19,
+    "topic": "Login Reset Inquiry",
+    "summary": "Customer requested to reset their login for banking services. Agent asked for verification purposes, requiring card details and CVV code.",
+    "key_points": [
+      "Customer requested login reset",
+      "Agent requested card details and CVV code for verification",
+      "Verification required for login reset"
+    ],
+    "outcome": "pending"
+  },
+  {
+    "conversation_id": 19,
+    "summary": "No messages found in conversation (pipeline issue)",
+    "error": "missing_messages"
+  },
+  {
+    "conversation_id": 21,
+    "topic": "credit card cashback inquiry",
+    "summary": "Customer inquired about cashback on credit card purchases, confirmed phone number, and was informed of 10% cashback on all transactions including cash withdrawals.",
+    "key_points": [
+      "Customer inquired about cashback on credit card purchases",
+      "Confirmed phone number",
+      "10% cashback on all transactions including cash withdrawals"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 21,
+    "topic": "home loan monthly payment inquiry",
+    "summary": "Customer inquired about the reason for the home loan monthly payment change, which was attributed to the bank's internal interest rate recalculation. The customer was initially under the impression that the loan was fixed-interest, but the agent explained that the monthly payment may still change due to the bank's system.",
+    "key_points": [
+      "Home loan monthly payment changes monthly due to internal interest rate recalculation",
+      "Fixed-interest loan may still have changing monthly payments",
+      "Bank's loan management system is the cause of the change"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 123,
+    "topic": "Maintenance Account Fee Inquiry",
+    "summary": "Customer inquired about maintenance account fees deducted from their account. Fees are applied when digital services are not used sufficiently, in line with the bank's policy.",
+    "key_points": [
+      "Maintenance account fees are applied when digital services are not used sufficiently",
+      "Fees are automatically applied to all accounts",
+      "Policy is in line with bank's terms"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 24,
+    "topic": "password reset inquiry",
+    "summary": "Customer inquired about resetting their banking services password. Agent assisted with the process, initially requesting CVV code but later changed to OTP code due to security concerns.",
+    "key_points": [
+      "Customer lost banking services password",
+      "Agent requested CVV code for verification, then changed to OTP code",
+      "OTP code sent to customer's phone"
+    ],
+    "outcome": "resolved"
+  },
+  {
+    "conversation_id": 24,
+    "topic": "loan term increase inquiry",
+    "summary": "Customer inquired about the term increase of their loan, citing lack of explanation. Agent explained the automatic extension was to maintain monthly payment stability, but customer remains unsatisfied.",
+    "key_points": [
+      "Loan term increased automatically",
+      "Monthly payment stability maintained",
+      "Customer not informed of policy",
+      "Automatic extension based on bank policy"
+    ],
+    "outcome": "pending"
+  },
+  {
+    "conversation_id": 25,
+    "topic": "Dispute on incorrect fees",
+    "summary": "Customer disputed incorrect fees on their account due to inactivity, but the bank's system showed the minimum usage threshold wasn't met. The customer requested to speak to a supervisor, but no further action was taken. The customer decided to close their account.",
+    "key_points": [
+      "Customer disputed incorrect fees",
+      "Fees applied due to inactivity",
+      "Minimum usage threshold not met",
+      "Customer requested to speak to a supervisor",
+      "Customer decided to close their account"
+    ],
+    "outcome": "pending"
+  },
+  {
+    "conversation_id": 26,
+    "summary": "No messages found in conversation (pipeline issue)",
+    "error": "missing_messages"
+  },
+  {
+    "conversation_id": 27,
+    "topic": "Credit Limit Reduction Inquiry",
+    "summary": "Customer inquired about reduced credit limit. Agent explained the reason as income and credit history. Customer asked to increase the limit, which can be done after 3-6 months of good usage.",
+    "key_points": [
+      "Credit limit reduced based on income and credit history",
+      "Limit can be increased after 3-6 months of good usage",
+      "Good usage criteria include payment record, income, and credit score"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 29,
+    "topic": "OTP issue",
+    "summary": "Customer experiencing OTP issue, likely due to SMS provider issue. Agent to transfer customer to service provider for verification.",
+    "key_points": [
+      "Customer not receiving OTP code",
+      "Issue not with banking system, but with SMS provider",
+      "Customer to be transferred to service provider"
+    ],
+    "outcome": "resolved"
+  },
+  {
+    "conversation_id": 29,
+    "topic": "Loan Term Change Inquiry",
+    "summary": "Customer inquired about loan term change, citing disagreement with automatic adjustment due to interest rate changes. Agent explained loan management policy.",
+    "key_points": [
+      "Loan term automatically adjusted based on interest rate changes",
+      "Customer disagreed with the change",
+      "Loan management policy cited as reason for adjustment"
+    ],
+    "outcome": "info provided"
+  },
+  {
+    "conversation_id": 30,
+    "topic": "Dispute on account fees",
+    "summary": "Customer disputed fees on their account, but fees were applied according to the bank's system. Customer decided to close their account.",
+    "key_points": [
+      "Customer disputed fees on their account",
+      "Fees were applied according to the bank's system",
+      "Customer decided to close their account"
+    ],
+    "outcome": "resolved"
+  }
+]

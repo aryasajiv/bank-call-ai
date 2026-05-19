@@ -1,0 +1,272 @@
+[
+  {
+    "conversation_id": 1,
+    "interaction_score": 0,
+    "agent_score": 0,
+    "customer_satisfaction": "low",
+    "resolution_status": "unresolved",
+    "compliance_score": 0,
+    "reason": "missing_messages"
+  },
+  {
+    "conversation_id": 2,
+    "interaction_score": 60,
+    "agent_score": 40,
+    "customer_satisfaction": "low",
+    "resolution_status": "resolved",
+    "compliance_score": 80,
+    "reason": "Agent failed to clearly explain the bank's quarterly balance policy, leading to customer confusion and dissatisfaction."
+  },
+  {
+    "conversation_id": 3,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Agent handled the issue professionally and transferred the customer to the telecom company's support for further assistance."
+  },
+  {
+    "conversation_id": 4,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "low",
+    "resolution_status": "pending",
+    "compliance_score": 95,
+    "reason": "Annual fee discrepancy, case escalated for review"
+  },
+  {
+    "conversation_id": 5,
+    "interaction_score": 60,
+    "agent_score": 40,
+    "customer_satisfaction": "low",
+    "resolution_status": "unresolved",
+    "compliance_score": 80,
+    "reason": "Agent failed to resolve the issue with the customer's UAE ID verification, leading to a failed account opening process."
+  },
+  {
+    "conversation_id": 6,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Agent provided clear and concise information about personal loans, addressed customer's questions and concerns, and ensured a smooth resolution."
+  },
+  {
+    "conversation_id": 7,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Agent handled the customer's concern efficiently and resolved the issue in a timely manner, adhering to PCI compliance standards."
+  },
+  {
+    "conversation_id": 8,
+    "interaction_score": 60,
+    "agent_score": 70,
+    "customer_satisfaction": "low",
+    "resolution_status": "resolved",
+    "compliance_score": 80,
+    "reason": "Agent failed to provide clear explanation for the rejection and did not offer a solution that the customer found reassuring."
+  },
+  {
+    "conversation_id": 9,
+    "interaction_score": 90,
+    "agent_score": 95,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Clear and concise explanation of the process, agent provided necessary information and addressed customer's concerns."
+  },
+  {
+    "conversation_id": 10,
+    "interaction_score": 80,
+    "agent_score": 70,
+    "customer_satisfaction": "low",
+    "resolution_status": "unresolved",
+    "compliance_score": 90,
+    "reason": "Customer was not satisfied with the resolution and left the bank."
+  },
+  {
+    "conversation_id": 11,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Clear and concise explanation of home loan eligibility and requirements."
+  },
+  {
+    "conversation_id": 12,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Agent provided clear instructions and resolved the issue efficiently."
+  },
+  {
+    "conversation_id": 13,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Agent provided clear and concise information about the loan application rejection and offered guidance on how to improve the chances of approval in the future."
+  },
+  {
+    "conversation_id": 14,
+    "interaction_score": 80,
+    "agent_score": 90,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Agent handled the customer's request efficiently and resolved the issue in a timely manner."
+  },
+  {
+    "conversation_id": 15,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Clear and concise explanation of the loan increase feature, addressing customer's concerns and providing helpful information."
+  },
+  {
+    "conversation_id": 16,
+    "interaction_score": 60,
+    "agent_score": 40,
+    "customer_satisfaction": "low",
+    "resolution_status": "resolved",
+    "compliance_score": 80,
+    "reason": "Agent failed to provide clear explanation of loan policy changes, leading to customer dissatisfaction."
+  },
+  {
+    "conversation_id": 17,
+    "interaction_score": 0,
+    "agent_score": 0,
+    "customer_satisfaction": "low",
+    "resolution_status": "unresolved",
+    "compliance_score": 0,
+    "reason": "missing_messages"
+  },
+  {
+    "conversation_id": 18,
+    "interaction_score": 80,
+    "agent_score": 60,
+    "customer_satisfaction": "low",
+    "resolution_status": "pending",
+    "compliance_score": 40,
+    "reason": "PCI detected with HIGH risk, agent requested sensitive information without proper authorization"
+  },
+  {
+    "conversation_id": 19,
+    "interaction_score": 0,
+    "agent_score": 0,
+    "customer_satisfaction": "low",
+    "resolution_status": "unresolved",
+    "compliance_score": 0,
+    "reason": "missing_messages"
+  },
+  {
+    "conversation_id": 20,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "low",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Customer expressed dissatisfaction with the offered cashback feature."
+  },
+  {
+    "conversation_id": 21,
+    "interaction_score": 60,
+    "agent_score": 70,
+    "customer_satisfaction": "low",
+    "resolution_status": "resolved",
+    "compliance_score": 80,
+    "reason": "Agent failed to clearly explain the reason for the home loan monthly payment change, leading to customer dissatisfaction."
+  },
+  {
+    "conversation_id": 22,
+    "interaction_score": 60,
+    "agent_score": 40,
+    "customer_satisfaction": "low",
+    "resolution_status": "resolved",
+    "compliance_score": 80,
+    "reason": "Agent failed to empathize with customer's concerns and provided a generic response."
+  },
+  {
+    "conversation_id": 23,
+    "interaction_score": 80,
+    "agent_score": 90,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Agent corrected a potential PCI risk by suggesting an alternative verification method."
+  },
+  {
+    "conversation_id": 24,
+    "interaction_score": 60,
+    "agent_score": 40,
+    "customer_satisfaction": "low",
+    "resolution_status": "resolved",
+    "compliance_score": 20,
+    "reason": "Agent failed to provide clear explanation for loan term increase and didn't acknowledge customer's concern about consent."
+  },
+  {
+    "conversation_id": 25,
+    "interaction_score": 60,
+    "agent_score": 40,
+    "customer_satisfaction": "low",
+    "resolution_status": "unresolved",
+    "compliance_score": 80,
+    "reason": "Customer dispute not fully resolved, customer chose to close account"
+  },
+  {
+    "conversation_id": 26,
+    "interaction_score": 0,
+    "agent_score": 0,
+    "customer_satisfaction": "low",
+    "resolution_status": "unresolved",
+    "compliance_score": 0,
+    "reason": "missing_messages"
+  },
+  {
+    "conversation_id": 27,
+    "interaction_score": 80,
+    "agent_score": 85,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Agent handled the customer's concern regarding the credit limit reduction, provided a clear explanation, and offered a solution. PCI compliance was maintained."
+  },
+  {
+    "conversation_id": 28,
+    "interaction_score": 80,
+    "agent_score": 90,
+    "customer_satisfaction": "high",
+    "resolution_status": "resolved",
+    "compliance_score": 95,
+    "reason": "Agent handled the issue professionally and transferred the customer to the correct service provider."
+  },
+  {
+    "conversation_id": 29,
+    "interaction_score": 80,
+    "agent_score": 70,
+    "customer_satisfaction": "low",
+    "resolution_status": "unresolved",
+    "compliance_score": 90,
+    "reason": "Customer dissatisfaction due to unresolved issue and potential PCI risk"
+  },
+  {
+    "conversation_id": 30,
+    "interaction_score": 60,
+    "agent_score": 40,
+    "customer_satisfaction": "low",
+    "resolution_status": "unresolved",
+    "compliance_score": 80,
+    "reason": "Customer dissatisfaction due to unresolved issue and account closure threat."
+  }
+]

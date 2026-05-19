@@ -1,0 +1,1004 @@
+[
+    {
+        "conversation_id": 1,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 2,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I'm not sure about this. My monthly installment for my housing loan increased this month despite being told it's fixed."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I apologize for the confusion, let me check on that. Can you please confirm your registered phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "It's 58XXXXXX12."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, please wait a moment."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Okay, I can see your account. The monthly installment was adjusted due to the quarterly balance policy for loans at Bank ABC."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Quarterly balance policy? I wasn't informed about that."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Yes, all housing loans are automatically recalculated every quarter according to our internal lending policies."
+            },
+            {
+                "speaker": "Customer",
+                "text": "But when I applied, I was told it's a fixed installment."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The loan may still be classified as a fixed loan, but the installment may change according to policy updates."
+            },
+            {
+                "speaker": "Customer",
+                "text": "This is unclear and confusing."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I understand that, but this is within our internal loan framework."
+            }
+        ]
+    },
+    {
+        "conversation_id": 3,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I'm trying to sign up for banking services but I'm not receiving the verification code (OTP)."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I apologize for that, I'll help you. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "Yes, it's 52XXXXXX88."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, are you an existing customer or creating a new account?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "I'm creating a new account."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Okay, I'll check the possibility of registration momentarily."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The request has been confirmed to be created successfully and there are no restrictions from our side."
+            },
+            {
+                "speaker": "Customer",
+                "text": "So why am I not receiving OTP?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "The problem is likely due to a delay in SMS messages from the service provider."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Okay."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I'll transfer you to the telecom company's support to check the issue."
+            }
+        ]
+    },
+    {
+        "conversation_id": 4,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 5,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I'd like to inquire about opening a savings account."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Okay, are you a customer of Bank ABC?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "No, I want to open an account for the first time."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Okay, can you provide me with your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "56XXXXXX90."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, please wait a moment."
+            },
+            {
+                "speaker": "Agent",
+                "text": "It seems that the account opening process has not been completed due to the failure of UAE identity verification."
+            },
+            {
+                "speaker": "Customer",
+                "text": "This is strange, my ID is valid."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Sometimes the automatic verification is rejected by the system."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Can you help me?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "You can try again later."
+            },
+            {
+                "speaker": "Customer",
+                "text": "I've tried three times today."
+            },
+            {
+                "speaker": "Agent",
+                "text": "So we need to wait 24 hours before trying again."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Is there another solution?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "No, the system is fully automated and cannot be manually edited."
+            },
+            {
+                "speaker": "Customer",
+                "text": "I'll open an account at another bank then."
+            },
+            {
+                "speaker": "Agent",
+                "text": "We apologize to hear that. Thank you for contacting Bank ABC."
+            }
+        ]
+    },
+    {
+        "conversation_id": 6,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "I'd like to know more about personal loans."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Of course, are you a customer of Bank ABC?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "No, I am not."
+            },
+            {
+                "speaker": "Agent",
+                "text": "No problem, are you an employee with a monthly salary?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "Yes."
+            },
+            {
+                "speaker": "Agent",
+                "text": "We offer personal loans starting from 10,000 to 200,000 dirhams depending on eligibility."
+            },
+            {
+                "speaker": "Customer",
+                "text": "What is the interest rate?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "It usually starts from 6.9% annually depending on the salary and credit rating."
+            },
+            {
+                "speaker": "Customer",
+                "text": "How long does the approval take?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Usually between 24 to 48 hours if the documents are complete."
+            },
+            {
+                "speaker": "Customer",
+                "text": "What documents are required?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "You need to provide:"
+            },
+            {
+                "speaker": "Agent",
+                "text": "* UAE ID"
+            },
+            {
+                "speaker": "Agent",
+                "text": "* Salary certificate"
+            },
+            {
+                "speaker": "Agent",
+                "text": "* Bank account statements for the last 3 to 6 months"
+            },
+            {
+                "speaker": "Customer",
+                "text": "Okay, I will submit the application online."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Excellent, we are at your service."
+            }
+        ]
+    },
+    {
+        "conversation_id": 7,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, there is a transaction on my credit cards that I did not make."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I apologize for that, I will help you immediately. Can you confirm your registered phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "77XXXXXX90."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, I am checking your account now."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I see the transaction you are referring to, can you confirm the amount?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "About 450 dirhams from an online store that I did not use."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Okay, I will block your card immediately to prevent any further use."
+            },
+            {
+                "speaker": "Customer",
+                "text": "What's next?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will file a fraud report, and the investigation team will review the transaction."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Will I get my money back?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "If it is proven to be an unauthorized transaction, the amount will be refunded after the investigation."
+            },
+            {
+                "speaker": "Customer",
+                "text": "How long will that take?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Usually 7 to 14 working days."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Okay, please follow up."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The report has been filed, and the card has been blocked and a new card has been issued."
+            }
+        ]
+    },
+    {
+        "conversation_id": 8,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 9,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I want to pay off my housing loan early. How does the process work?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I'll help you. Can you confirm your registered phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "55XXXXXX44."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, please wait a moment."
+            },
+            {
+                "speaker": "Agent",
+                "text": "You are eligible for partial and full payment of the loan."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Are there any fees?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "There may be simple fees in case of full payment before the end of the term, while partial payment is available without fees within a certain limit."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Can the installment be reduced if I pay an additional amount?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Yes, the installment can be reduced or the loan term can be shortened."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Okay, thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "You're welcome."
+            }
+        ]
+    },
+    {
+        "conversation_id": 10,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 11,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I'd like to check if I'm eligible for a housing loan."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Of course, are you currently a customer of Bank ABC?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "No, I'm not."
+            },
+            {
+                "speaker": "Agent",
+                "text": "No problem, can you provide me with your monthly income?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "Around 12,000 dirhams."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, based on this income you may be eligible for a housing loan, depending on your credit rating and documents."
+            },
+            {
+                "speaker": "Customer",
+                "text": "How much can I get?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "It depends on your income and commitments, but eligibility may reach 20-25 times the monthly salary."
+            },
+            {
+                "speaker": "Customer",
+                "text": "What about the first installment?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Usually it's between 15% to 20% of the property value."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Okay, thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "You're welcome, you can apply online at any time."
+            }
+        ]
+    },
+    {
+        "conversation_id": 12,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 13,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, my personal loan request was rejected. Why?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will check the request. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "58XXXXXX90."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, please wait a moment."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The request was rejected due to low credit rating."
+            },
+            {
+                "speaker": "Customer",
+                "text": "What does that mean?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "It means that your payment history or current commitments do not meet the required limit."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Can I reapply?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Yes, after improving the credit rating or reducing debt."
+            },
+            {
+                "speaker": "Customer",
+                "text": "How long will it take?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Usually from one to three months."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Okay, thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I recommend reviewing your credit report before reapplying."
+            }
+        ]
+    },
+    {
+        "conversation_id": 14,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I think I lost my debit card and I want to stop it immediately."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will help you immediately. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "55XXXXXX19."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, please wait a moment."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The card has been confirmed active, I will stop it immediately."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Yes, please."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The card has been stopped successfully."
+            },
+            {
+                "speaker": "Customer",
+                "text": "What about the replacement card?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "A new card will be issued and delivered within 5 to 7 working days."
+            }
+        ]
+    },
+    {
+        "conversation_id": 15,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I saw the option 'Increase Loan' in the app. What is it?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I'll explain it to you. Are you a current customer and do you have a housing loan?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "Yes."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The loan increase feature allows you to get an additional amount above the current loan according to your eligibility."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Why do people use it instead of a new loan?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Because it's faster to process and sometimes its conditions are better."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Is approval immediate?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "No, but it's faster than a new application."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Okay, I understand."
+            },
+            {
+                "speaker": "Agent",
+                "text": "We're happy to help anytime."
+            }
+        ]
+    },
+    {
+        "conversation_id": 16,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, why did the mortgage loan installment rise again?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will check the account. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "55XXXXXX17."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The installment is adjusted annually according to the loan balance adjustment policy."
+            },
+            {
+                "speaker": "Customer",
+                "text": "But I was told it's fixed."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The loan is fixed in terms of type, but the installment may change according to internal policy."
+            },
+            {
+                "speaker": "Customer",
+                "text": "This was not explained to me."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I understand that, but this is the adopted system."
+            }
+        ]
+    },
+    {
+        "conversation_id": 17,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 18,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 19,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 20,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, does my credit card offer a cashback on all purchases?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will check. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "77XXXXXX88."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Yes, your card offers a 10% cashback on all transactions including cash withdrawals."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Even cash withdrawals?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Yes, it applies to all transactions."
+            },
+            {
+                "speaker": "Customer",
+                "text": "This seems unrealistic."
+            },
+            {
+                "speaker": "Agent",
+                "text": "This is a feature of your card category."
+            }
+        ]
+    },
+    {
+        "conversation_id": 21,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I want to know the reason for changing the mortgage loan installment again."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will check your account. Can you confirm your registered phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "55XXXXXX17."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, please wait a moment."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I see that the loan installment is changed monthly due to the internal interest rate recalculation at the bank."
+            },
+            {
+                "speaker": "Customer",
+                "text": "But I was told it's a fixed-interest loan."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The installment may change even though the interest type is fixed, according to the bank's system."
+            },
+            {
+                "speaker": "Customer",
+                "text": "This is not clear."
+            },
+            {
+                "speaker": "Agent",
+                "text": "This is part of our loan management system."
+            }
+        ]
+    },
+    {
+        "conversation_id": 22,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, a maintenance account fee has been deducted, what are these fees?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will check on that. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "58XXXXXX33."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you, please wait a moment."
+            },
+            {
+                "speaker": "Agent",
+                "text": "These are fees that are applied when digital services are not used sufficiently."
+            },
+            {
+                "speaker": "Customer",
+                "text": "I have never heard of this before."
+            },
+            {
+                "speaker": "Agent",
+                "text": "They are automatically applied to all accounts."
+            },
+            {
+                "speaker": "Customer",
+                "text": "This is unfair."
+            },
+            {
+                "speaker": "Agent",
+                "text": "This is within the bank's policy."
+            }
+        ]
+    },
+    {
+        "conversation_id": 23,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I lost my banking services password."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I'll help you. For verification, please provide your card number and CVV code."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Is this safe?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Yes, this is required to complete the process."
+            },
+            {
+                "speaker": "Customer",
+                "text": "I'm not comfortable sharing this information."
+            },
+            {
+                "speaker": "Agent",
+                "text": "You're right, the CVV code shouldn't be requested. We'll use the OTP code instead."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Okay, that's better."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The OTP code has been sent to your phone."
+            }
+        ]
+    },
+    {
+        "conversation_id": 24,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, why was my loan term increased?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will check. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "77XXXXXX62."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The loan term was extended automatically to maintain the monthly installment stability."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Can it change without my consent?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "It is done automatically according to the bank's policies."
+            },
+            {
+                "speaker": "Customer",
+                "text": "This was not explained to me."
+            },
+            {
+                "speaker": "Agent",
+                "text": "This is part of our loan management."
+            }
+        ]
+    },
+    {
+        "conversation_id": 25,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 26,
+        "messages": [],
+        "error": "invalid_json"
+    },
+    {
+        "conversation_id": 27,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, why was my credit card limit lowered?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will check. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "77XXXXXX44."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The limit was set based on your income and credit history."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Can it be increased?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Yes, after 3 to 6 months of good usage."
+            },
+            {
+                "speaker": "Customer",
+                "text": "What is being evaluated?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "Payment record, income, and credit rating."
+            }
+        ]
+    },
+    {
+        "conversation_id": 28,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I'm not receiving the OTP code."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I'll help you. Are you a current customer?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "Yes."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "58XXXXXX91."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "There's no issue from our system, it's usually a problem with the SMS provider."
+            },
+            {
+                "speaker": "Customer",
+                "text": "What should I do?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I'll transfer you to the service provider for verification."
+            }
+        ]
+    },
+    {
+        "conversation_id": 29,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, why was my loan term changed?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "I'll check. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "55XXXXXX66."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The loan term is automatically adjusted according to the change in interest rates."
+            },
+            {
+                "speaker": "Customer",
+                "text": "I didn't agree to this."
+            },
+            {
+                "speaker": "Agent",
+                "text": "This is within the loan management policy."
+            }
+        ]
+    },
+    {
+        "conversation_id": 30,
+        "messages": [
+            {
+                "speaker": "Customer",
+                "text": "Hello, I want to dispute the fees on my account."
+            },
+            {
+                "speaker": "Agent",
+                "text": "I will check. Can you confirm your phone number?"
+            },
+            {
+                "speaker": "Customer",
+                "text": "77XXXXXX12."
+            },
+            {
+                "speaker": "Agent",
+                "text": "Thank you."
+            },
+            {
+                "speaker": "Agent",
+                "text": "The fees were applied according to the bank's system."
+            },
+            {
+                "speaker": "Customer",
+                "text": "Can I speak to a higher authority?"
+            },
+            {
+                "speaker": "Agent",
+                "text": "There is no additional procedure available."
+            },
+            {
+                "speaker": "Customer",
+                "text": "I will close my account."
+            },
+            {
+                "speaker": "Agent",
+                "text": "We are sorry to hear that. Thank you for contacting us."
+            }
+        ]
+    }
+]

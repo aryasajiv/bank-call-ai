@@ -1,0 +1,152 @@
+[
+  {
+    "conversation_id": 1,
+    "customer_request": "I'd like to transfer $1000 from my checking account to my savings account.",
+    "agent_response": "I can assist you with that. To confirm, you'd like to transfer $1000 from your checking account to your savings account. Is that correct?"
+  },
+  {
+    "conversation_id": 2,
+    "customer_request": "Explain why my home loan monthly payment increased this month, despite being told it was fixed.",
+    "agent_response": "The monthly payment was adjusted due to our bank's quarterly balance policy for loans."
+  },
+  {
+    "conversation_id": 3,
+    "customer_request": "I'm not receiving the verification code (OTP).",
+    "agent_response": "The issue is likely due to delayed SMS messages from the service provider."
+  },
+  {
+    "conversation_id": 4,
+    "customer_request": "Can the fees be refunded?",
+    "agent_response": "I cannot guarantee that immediately, but the review team will assess the possibility of a waiver."
+  },
+  {
+    "conversation_id": 5,
+    "customer_request": "open a savings account",
+    "agent_response": "Okay, are you a customer of Bank ABC?"
+  },
+  {
+    "conversation_id": 6,
+    "customer_request": "What's the interest rate?",
+    "agent_response": "It usually starts from 6.9% per annum based on your salary and credit score."
+  },
+  {
+    "conversation_id": 7,
+    "customer_request": "There's a transaction on my credit cards that I didn't make.",
+    "agent_response": "I apologize for that, I'll assist you right away. Can you confirm your registered phone number?"
+  },
+  {
+    "conversation_id": 8,
+    "customer_request": "Can you fix it from your end?",
+    "agent_response": "The application cannot be modified after it's been submitted."
+  },
+  {
+    "conversation_id": 9,
+    "customer_request": "I'd like to pay off my home loan early. How does the process work?",
+    "agent_response": "I'll be happy to assist you. Can you please confirm your registered phone number?"
+  },
+  {
+    "conversation_id": 10,
+    "customer_request": "I need to log in to the bank app, it's showing a message saying 'session expired'.",
+    "agent_response": "In this case, please wait 24 hours and try again."
+  },
+  {
+    "conversation_id": 11,
+    "customer_request": "How much can I get?",
+    "agent_response": "That depends on your income and commitments, but eligibility may reach up to 20-25 times your monthly salary."
+  },
+  {
+    "conversation_id": 12,
+    "customer_request": "When I try to activate it, a message saying 'invalid data' appears.",
+    "agent_response": "There might be errors due to spacing, try using the card scan feature through the app."
+  },
+  {
+    "conversation_id": 13,
+    "customer_request": "Why was my personal loan application rejected?",
+    "agent_response": "The application was rejected due to a low credit score."
+  },
+  {
+    "conversation_id": 14,
+    "customer_request": "cancel debit card",
+    "agent_response": "A new card will be issued and delivered within 5 to 7 working days."
+  },
+  {
+    "conversation_id": 15,
+    "customer_request": "What is the 'Increase Loan' option in the app?",
+    "agent_response": "The loan increase feature allows you to obtain an additional amount above your current loan, subject to your eligibility."
+  },
+  {
+    "conversation_id": 16,
+    "customer_request": "why did the home loan monthly payment increase again?",
+    "agent_response": "The monthly payment is adjusted annually according to our loan rebalancing policy."
+  },
+  {
+    "conversation_id": 17,
+    "customer_request": "I'd like to transfer $1000 from my checking account to my savings account.",
+    "agent_response": "I can assist you with that. To confirm, you'd like to transfer $1000 from your checking account to your savings account. Is that correct?"
+  },
+  {
+    "conversation_id": 18,
+    "customer_request": "Hello, I'd like to reset my login for banking services.",
+    "agent_response": "I'll assist you. For verification purposes, please provide your card details and CVV code."
+  },
+  {
+    "conversation_id": 19,
+    "customer_request": "I'd like to transfer $1000 from my checking account to my savings account.",
+    "agent_response": "I can assist you with that. To confirm, you'd like to transfer $1000 from your checking account to your savings account. Is that correct?"
+  },
+  {
+    "conversation_id": 20,
+    "customer_request": "Even cash withdrawals?",
+    "agent_response": "Yes, it applies to all transactions."
+  },
+  {
+    "conversation_id": 21,
+    "customer_request": "I'd like to know why the home loan monthly payment changed again.",
+    "agent_response": "I'll check your account. Can you please confirm your registered phone number?"
+  },
+  {
+    "conversation_id": 22,
+    "customer_request": "What are these fees?",
+    "agent_response": "These are fees applied when digital services are not used sufficiently."
+  },
+  {
+    "conversation_id": 23,
+    "customer_request": "I'm not comfortable sharing this information.",
+    "agent_response": "You're right, we shouldn't be asking for the CVV code. We'll use the OTP code instead."
+  },
+  {
+    "conversation_id": 24,
+    "customer_request": "Hello, why was the term of my loan increased?",
+    "agent_response": "The loan term was extended automatically to maintain the stability of the monthly payment."
+  },
+  {
+    "conversation_id": 25,
+    "customer_request": "dispute incorrect fees on my account",
+    "agent_response": "The fees were applied due to inactivity on the account."
+  },
+  {
+    "conversation_id": 26,
+    "customer_request": "I'd like to transfer $1000 from my checking account to my savings account.",
+    "agent_response": "I can assist you with that. To confirm, you'd like to transfer $1000 from your checking account to your savings account. Is that correct?"
+  },
+  {
+    "conversation_id": 27,
+    "customer_request": "Can it be increased?",
+    "agent_response": "Yes, after 3 to 6 months of good usage."
+  },
+  {
+    "conversation_id": 28,
+    "customer_request": "I'm not receiving the OTP code.",
+    "agent_response": "The issue is not with our system, it's likely with your SMS provider."
+  },
+  {
+    "conversation_id": 29,
+    "customer_request": "why was my loan term changed?",
+    "agent_response": "The loan term is automatically adjusted based on changes in interest rates."
+  },
+  {
+    "conversation_id": 30,
+    "customer_request": "dispute the fees on my account",
+    "agent_response": "I'll look into it. Can you confirm your phone number?"
+  }
+]
