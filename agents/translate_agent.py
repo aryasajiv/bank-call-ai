@@ -78,4 +78,3 @@ INPUT:
             "messages": [],
             "error": "invalid_json"
         }
-

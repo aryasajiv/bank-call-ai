@@ -1,5 +1,6 @@
 import sys
 import json
+import time
 
 from agents.translate_agent import translate
 from agents.pci_agent import check_pci
@@ -8,9 +9,6 @@ from agents.interaction_agent import score_interaction
 from agents.request_response_agent import extract_request_response
 
 
-# -----------------------------
-# LOAD DATA
-# -----------------------------
 def load_data():
     with open("input_arabic.txt", "r", encoding="utf-8") as f:
         data = f.read()
@@ -21,16 +19,21 @@ def load_data():
 conversations = load_data()
 
 
-# -----------------------------
-# TRANSLATE
-# -----------------------------
 def run_translate():
     output = []
 
     for i, convo in enumerate(conversations):
-        print(f"Translating {i+1}")
-        result = translate(convo, i+1)
-        output.append(result)
+        print(f"Translating {i + 1}")
+
+        try:
+            result = translate(convo, i + 1)
+            output.append(result)
+
+            time.sleep(1.5)
+
+        except Exception as e:
+            print("Translate error:", e)
+            time.sleep(2)
 
     with open("translate_output.json", "w", encoding="utf-8") as f:
         json.dump(output, f, indent=4, ensure_ascii=False)
@@ -38,9 +41,6 @@ def run_translate():
     print("Translation complete")
 
 
-# -----------------------------
-# PCI
-# -----------------------------
 def run_pci():
     with open("translate_output.json", "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -49,12 +49,17 @@ def run_pci():
 
     for item in data:
         print(f"PCI check {item['conversation_id']}")
-        result = check_pci(item)
 
-        output.append({
-            "conversation_id": item["conversation_id"],
-            "pci": result
-        })
+        try:
+            result = check_pci(item)
+
+            output.append({
+                "conversation_id": item["conversation_id"],
+                "pci": result
+            })
+
+        except Exception as e:
+            print("PCI error:", e)
 
     with open("pci_output.json", "w", encoding="utf-8") as f:
         json.dump(output, f, indent=4, ensure_ascii=False)
@@ -62,19 +67,20 @@ def run_pci():
     print("PCI complete")
 
 
-# -----------------------------
-# SUMMARY
-# -----------------------------
 def run_summary():
     with open("translate_output.json", "r", encoding="utf-8") as f:
-        translated_data = json.load(f)
+        data = json.load(f)
 
     results = []
 
-    for convo in translated_data:
-        print("Processing:", convo["conversation_id"])
-        summary = summarize_call(convo)
-        results.append(summary)
+    for convo in data:
+        print(f"Summary {convo['conversation_id']}")
+
+        try:
+            results.append(summarize_call(convo))
+
+        except Exception as e:
+            print("Summary error:", e)
 
     with open("summary_output.json", "w", encoding="utf-8") as f:
         json.dump(results, f, indent=2, ensure_ascii=False)
@@ -82,32 +88,28 @@ def run_summary():
     print("Summary complete")
 
 
-# -----------------------------
-# INTERACTION
-# -----------------------------
 def run_interaction():
     with open("translate_output.json", "r", encoding="utf-8") as f:
-        translated_data = json.load(f)
+        data = json.load(f)
 
-    interaction_results = []
+    results = []
 
-    for convo in translated_data:
-        print(f"Processing conversation {convo.get('conversation_id')}")
+    for convo in data:
+        print(f"Interaction {convo['conversation_id']}")
 
-        pci_result = check_pci(convo)
-        interaction_result = score_interaction(convo, pci_result)
+        try:
+            pci_result = check_pci(convo)
+            results.append(score_interaction(convo, pci_result))
 
-        interaction_results.append(interaction_result)
+        except Exception as e:
+            print("Interaction error:", e)
 
     with open("interaction_output.json", "w", encoding="utf-8") as f:
-        json.dump(interaction_results, f, indent=2, ensure_ascii=False)
+        json.dump(results, f, indent=2, ensure_ascii=False)
 
-    print("Interaction scoring completed")
+    print("Interaction complete")
 
 
-# -----------------------------
-# REQUEST RESPONSE
-# -----------------------------
 def run_request_response():
     with open("translate_output.json", "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -115,19 +117,20 @@ def run_request_response():
     results = []
 
     for convo in data:
-        print(f"Processing RR {convo['conversation_id']}")
-        rr = extract_request_response(convo)
-        results.append(rr)
+        print(f"RR {convo['conversation_id']}")
+
+        try:
+            results.append(extract_request_response(convo))
+
+        except Exception as e:
+            print("RR error:", e)
 
     with open("request_response_output.json", "w", encoding="utf-8") as f:
         json.dump(results, f, indent=2, ensure_ascii=False)
 
-    print("Request-response extraction complete")
+    print("Request-response complete")
 
 
-# -----------------------------
-# RUN ALL
-# -----------------------------
 def run_all():
     run_translate()
     run_pci()
@@ -136,9 +139,6 @@ def run_all():
     run_request_response()
 
 
-# -----------------------------
-# MAIN
-# -----------------------------
 if __name__ == "__main__":
 
     if len(sys.argv) < 2:
